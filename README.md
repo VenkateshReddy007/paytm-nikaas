@@ -58,11 +58,11 @@ On a live test call, wait for the greeting to finish and say the complete seven-
 
 ### Verify the build
 
-Stop the development server first.
+Stop the development server first. Build before running the standalone type check so Next.js generates the route types used by the pages.
 
 ~~~sh
-npm run typecheck
 npm run build
+npm run typecheck
 npm start
 ~~~
 
